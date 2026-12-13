@@ -2,6 +2,8 @@
 
 Prep Desk is a browser-based workspace for interview preparation. Organize questions by subject or resume project, draft answers in Markdown, and practice recalling them before revealing the answer.
 
+**[Try Prep Desk live](https://prep-desk-practice.netlify.app/)**
+
 ## Practice flow
 
 1. **Create a topic** such as System Design, Databases, or a project from your resume. Choose **Try a sample topic** to explore with demo questions.
