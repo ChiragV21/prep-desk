@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prep Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap">
+</head>
+<body>
+  <div class="app">
+    <aside class="shelf">
+      <div class="brand">
+        <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.6 4.6 2.4 7.4 7 8-4.6.6-6.4 3.4-7 8-.6-4.6-2.4-7.4-7-8 4.6-.6 6.4-3.4 7-8Z"/><circle cx="19" cy="19" r="1.6"/><circle cx="5" cy="4.5" r="1.2"/></svg>
+        <h1>Prep Desk</h1>
+      </div>
+      <div class="shelf-actions">
+        <button class="btn sm mobile-only" id="switchTopic" type="button" aria-expanded="false" aria-controls="topicPanel">Switch topic</button>
+        <details class="settings">
+          <summary class="btn sm">Settings</summary>
+          <div class="settings-panel">
+            <div class="account" id="account" hidden></div>
+            <button class="btn sm" id="exportBtn" type="button">Download backup</button>
+            <button class="btn sm" id="importBtn" type="button">Import backup</button>
+            <input type="file" id="importFile" accept="application/json,.json" hidden>
+            <button class="save-state" id="saveState" type="button"></button>
+          </div>
+        </details>
+      </div>
+      <div class="topic-panel" id="topicPanel">
+        <form class="add-topic" id="addTopicForm">
+          <span class="plus" aria-hidden="true">+</span>
+          <input id="newTopic" placeholder="New topic or project" maxlength="120" autocomplete="off" aria-label="New topic name">
+          <button class="btn primary sm" type="submit">Add</button>
+        </form>
+        <div class="shelf-label">Topics &amp; projects</div>
+        <nav class="topics" id="topics"></nav>
+      </div>
+      <div class="shelf-foot">
+        <div class="overall" id="overall"></div>
+      </div>
+    </aside>
+    <main class="desk" id="desk"><div class="loading">Loading…</div></main>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+apps-script/Config.gs
+apps-script/.clasp.json
+
+.DS_Store

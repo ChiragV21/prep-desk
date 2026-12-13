@@ -1,0 +1,24 @@
+{
+  "name": "prep-desk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sheet:login": "clasp login",
+    "sheet:create": "cd apps-script && clasp create-script --type sheets --title \"Prep Desk DB\" --rootDir .",
+    "sheet:push": "./scripts-gen-config.sh && cd apps-script && clasp push --force",
+    "sheet:deploy": "cd apps-script && clasp create-deployment --description \"Prep Desk API\""
+  },
+  "dependencies": {
+    "dompurify": "^3.1.6",
+    "marked": "^12.0.2",
+    "qrcode-generator": "^1.4.4"
+  },
+  "devDependencies": {
+    "@google/clasp": "^3.4.1",
+    "vite": "^5.4.0"
+  }
+}
